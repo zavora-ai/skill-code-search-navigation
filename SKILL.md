@@ -1,19 +1,11 @@
 ---
 name: code-search-navigation
 description: Orchestrate code intelligence — semantic search, symbol lookup, call graphs, dependency graphs, code ownership, and context packs. Use when finding code definitions, understanding call chains, mapping dependencies, identifying code owners, or building context for changes.
-version: "1.0.0"
 license: Apache-2.0
-allowed-tools:
-  - semantic_search
-  - lookup_symbol
-  - find_references
-  - call_graph
-  - dependency_graph
-  - codeowners
-  - context_pack
-  - explain_symbol
-tags: [devops, code-search, navigation, dependencies, symbols]
+compatibility: Requires mcp-code-search server connected.
+allowed-tools: [semantic_search, lookup_symbol, find_references, call_graph, dependency_graph, codeowners, context_pack, explain_symbol]
 metadata:
+  category: engineering
   author: Zavora AI
   mcp-server: mcp-code-search
   success-criteria:
